@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informatics Online — Flagship e-Governance Technology Magazine</title>
+    <meta name="description" content="Informatics Online is the flagship e-Governance technology magazine published by National Informatics Centre (NIC), MeitY, Government of India." />
+    <meta name="theme-color" content="#b91c1c" />
+    <link rel="canonical" href="https://informatics.uxdtstudio.in/" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
+    <link rel="alternate" hreflang="en" href="https://informatics.uxdtstudio.in/?lng=en" />
+    <link rel="alternate" hreflang="hi" href="https://informatics.uxdtstudio.in/?lng=hi" />
+    <link rel="alternate" hreflang="x-default" href="https://informatics.uxdtstudio.in/" />
+
+    <!-- Social previews -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Informatics Online" />
+    <meta property="og:title" content="Informatics Online — Flagship e-Governance Technology Magazine" />
+    <meta property="og:description" content="The flagship e-Governance technology magazine of the National Informatics Centre (NIC), Ministry of Electronics & IT, Government of India." />
+    <meta property="og:url" content="https://informatics.uxdtstudio.in/" />
+    <meta property="og:image" content="https://informatics.uxdtstudio.in/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@NICMeity" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "GovernmentOrganization",
+            "@id": "https://www.nic.in/#org",
+            "name": "National Informatics Centre",
+            "alternateName": "NIC",
+            "url": "https://www.nic.in",
+            "parentOrganization": { "@type": "GovernmentOrganization", "name": "Ministry of Electronics and Information Technology, Government of India", "url": "https://www.meity.gov.in" },
+            "areaServed": { "@type": "Country", "name": "India" },
+            "address": { "@type": "PostalAddress", "streetAddress": "A-Block, CGO Complex, Lodhi Road", "addressLocality": "New Delhi", "postalCode": "110003", "addressCountry": "IN" }
+          },
+          {
+            "@type": "Periodical",
+            "name": "Informatics Online",
+            "description": "The flagship e-Governance technology magazine of the National Informatics Centre.",
+            "url": "https://informatics.uxdtstudio.in/",
+            "inLanguage": ["en", "hi", "ta", "te", "bn", "mr", "gu", "kn", "ml"],
+            "publisher": { "@id": "https://www.nic.in/#org" }
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Tamil:wght@400;600&family=Noto+Sans+Telugu:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Malayalam:wght@400;600&display=swap" rel="stylesheet" />
+    <!-- Applies the saved theme before first paint (external file so CSP can forbid inline scripts) -->
+    <script src="theme-init.js"></script>
+
+    <!-- Styles for the static shell below (shown only until React loads, or without JavaScript) -->
+    <style>
+      .shell { font-family: Inter, system-ui, sans-serif; color: #111; background: #fff; min-height: 100vh; display: flex; flex-direction: column; }
+      .shell a { color: inherit; }
+      .shell-skip { position: absolute; left: -9999px; top: 8px; background: #b91c1c; color: #fff !important; padding: 8px 14px; z-index: 10; }
+      .shell-skip:focus { left: 8px; }
+      .shell-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; max-width: 1200px; width: 100%; margin: 0 auto; padding: 14px 24px; }
+      .shell-header img { height: 36px; width: auto; display: block; }
+      .shell-nav ul { display: flex; flex-wrap: wrap; gap: 20px; list-style: none; margin: 0; padding: 0; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+      .shell-nav a { text-decoration: none; }
+      .shell-lang { font-size: 14px; display: flex; gap: 12px; }
+      .shell-main { flex: 1; max-width: 1200px; width: 100%; margin: 0 auto; padding: 48px 24px; }
+      .shell-main h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: clamp(28px, 4vw, 44px); line-height: 1.2; margin: 0 0 16px; }
+      .shell-main p { font-size: 18px; line-height: 1.6; color: #444; max-width: 720px; margin: 0; }
+      .shell-footer { background: #111; color: #ddd; padding: 24px; font-size: 13px; }
+      .shell-footer-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+      .shell-footer ul { display: flex; flex-wrap: wrap; gap: 16px; list-style: none; margin: 0; padding: 0; }
+      .shell-footer p { margin: 0 0 4px; }
+      html.theme-dark .shell { background: #111; color: #eee; }
+      html.theme-dark .shell-main p { color: #bbb; }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Static shell: replaced by the React app on load. Keeps the page usable,
+           and readable by crawlers and audit tools, before / without JavaScript. -->
+      <div class="shell">
+        <a class="shell-skip" href="#main-content">Skip to main content</a>
+        <header class="shell-header">
+          <a href="./" aria-label="Informatics Online — Home"><img src="logo-black.png" alt="Informatics Online" width="160" height="36" /></a>
+          <nav class="shell-nav" aria-label="Main">
+            <ul>
+              <li><a href="#/news">News</a></li>
+              <li><a href="#/editorial">Editorial Team</a></li>
+              <li><a href="#/archive">Archive</a></li>
+              <li><a href="#/write-for-us">Write for Us</a></li>
+            </ul>
+          </nav>
+          <div class="shell-lang" aria-label="Language">
+            <a href="?lng=en" hreflang="en" lang="en">English</a>
+            <a href="?lng=hi" hreflang="hi" lang="hi">हिन्दी</a>
+          </div>
+        </header>
+        <main id="main-content" class="shell-main" tabindex="-1">
+          <h1>Informatics Online — Flagship e-Governance Technology Magazine</h1>
+          <p>The flagship e-Governance technology magazine of the National Informatics Centre (NIC), Ministry of Electronics &amp; Information Technology, Government of India.</p>
+          <noscript><p><strong>Please enable JavaScript to read articles on this site.</strong></p></noscript>
+        </main>
+        <footer class="shell-footer">
+          <div class="shell-footer-inner">
+            <div>
+              <p>© 2026 National Informatics Centre, Ministry of Electronics &amp; Information Technology, Government of India</p>
+              <p>Last updated on <time datetime="%VITE_BUILD_DATE%">%VITE_BUILD_DATE%</time> · <a href="https://www.india.gov.in" rel="noopener">National Portal of India</a></p>
+            </div>
+            <nav aria-label="Website policies">
+              <ul>
+                <li><a href="#/privacy-policy">Privacy Policy</a></li>
+                <li><a href="#/terms-and-conditions">Terms &amp; Conditions</a></li>
+                <li><a href="#/copyright-policy">Copyright Policy</a></li>
+                <li><a href="#/hyperlinking-policy">Hyperlinking Policy</a></li>
+                <li><a href="#/accessibility-statement">Accessibility Statement</a></li>
+                <li><a href="#/contact">Contact &amp; Feedback</a></li>
+                <li><a href="#/sitemap">Sitemap</a></li>
+              </ul>
+            </nav>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
